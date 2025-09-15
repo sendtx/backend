@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_gw4XBiJcJ3
+createdAt: 2025-09-09T14:39:20.849945
+updatedAt: 2025-09-15T12:07:26.957227
+workspaceId: wk_PcxTy6cjmc
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: ''
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: Authorization
+  value: Bearer ${[ TOKEN ]}
+  id: yKHeBdhuJG
+- enabled: true
+  name: ''
+  value: ''
+  id: DcgkUGe0PN
+method: GET
+name: ''
+sortPriority: -1757411510667.998
+url: https://bun.sendtx.orb.local/v1/user
+urlParameters: []

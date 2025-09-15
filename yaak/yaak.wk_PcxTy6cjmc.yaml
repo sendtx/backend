@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_PcxTy6cjmc
+createdAt: 2025-09-09T09:51:47.837428
+updatedAt: 2025-09-09T09:51:47.837429
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: SendTX
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

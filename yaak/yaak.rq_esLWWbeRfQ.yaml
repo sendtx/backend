@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_esLWWbeRfQ
+createdAt: 2025-09-09T14:33:42.640038
+updatedAt: 2025-09-15T12:08:04.337993
+workspaceId: wk_PcxTy6cjmc
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "john@example.com",
+      "password": "deadbeefboobarcrypto"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: ax9z2C8Ew8
+method: POST
+name: ''
+sortPriority: -1757411510667.999
+url: https://bun.sendtx.orb.local/v1/auth/signin
+urlParameters: []
