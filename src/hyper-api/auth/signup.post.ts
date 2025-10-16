@@ -21,7 +21,6 @@ export default hyperApi
 		),
 	)
 	.action(async (request) => {
-		// TODO: catch duplicate row error
 		// TODO: support captcha
 
 		try {
@@ -35,10 +34,9 @@ export default hyperApi
 		} catch (error) {
 			// error.code === 'ER_DUP_ENTRY'
 			if (
-				isMySqlError(error) &&
-				// FIXME: bun does not return correct error code
-				error.message.includes('Duplicate entry') &&
-				error.message.includes("for key 'email'")
+				isMySqlError(error) // FIXME: bun does not return correct error code
+				&& error.message.includes('Duplicate entry')
+				&& error.message.includes("for key 'email'")
 			) {
 				throw new HyperAPIUserEmailTakenError();
 			}

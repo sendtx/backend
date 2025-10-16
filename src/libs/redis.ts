@@ -1,14 +1,14 @@
 import { RedisXClient } from '@redis-x/client';
 import { createClient } from 'redis';
 import * as v from 'valibot';
-import { envNumberSchema } from './valibot.js';
+import { stringToNumberSchema } from './valibot.js';
 
 const env = v.parse(
 	v.object({
-		REDIS_HOST: v.string(),
-		REDIS_PORT: v.fallback(v.optional(envNumberSchema), undefined),
+		REDIS_HOST: v.pipe(v.string(), v.minLength(1)),
+		REDIS_PORT: v.fallback(v.optional(stringToNumberSchema), undefined),
 	}),
-	Bun.env,
+	process.env,
 );
 
 export const redisClient = createClient({
